@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>কৃষিবন্ধু</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f3f8f1;
+  color:#243528;
+}
+header{
+  background:#16833d;
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+header h1{margin:0;font-size:28px}
+header p{margin:7px 0 0}
+main{max-width:950px;margin:auto;padding:16px}
+.search{
+  width:100%;padding:14px;
+  border:1px solid #ddd;border-radius:12px;
+  font-size:16px;margin-bottom:20px;
+}
+h2{font-size:21px;color:#176b35}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+}
+.tile{
+  background:white;border-radius:14px;
+  overflow:hidden;box-shadow:0 2px 8px #0001;
+}
+.tile img{
+  width:100%;height:125px;object-fit:cover;
+}
+.tile h3{margin:10px;font-size:17px}
+.tile p{margin:0 10px 12px;color:#667366;font-size:13px}
+.weather{
+  background:#fff4d8;padding:16px;
+  border-radius:14px;margin-top:22px;
+}
+.weather strong{color:#a45b00}
+.calendar{
+  background:white;padding:16px;
+  border-radius:14px;margin-top:20px;
+}
+footer{
+  text-align:center;padding:20px;
+  color:#667366;font-size:13px;
+}
+@media(min-width:650px){
+  .grid{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>🌿 কৃষিবন্ধু</h1>
+  <p>আপনার কৃষি, আপনার পাশে।</p>
+</header>
+
+<main>
+  <input class="search" type="search"
+  placeholder="কৃষি তথ্য খুঁজুন...">
+
+  <h2>আমাদের কৃষি সেবা</h2>
+
+  <section class="grid">
+    <article class="tile">
+      <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600" alt="ফসলের ক্ষেত">
+      <h3>ফসল চাষ</h3>
+      <p>বিভিন্ন ফসলের চাষাবাদের তথ্য</p>
+    </article>
+
+    <article class="tile">
+      <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=600" alt="কৃষি ক্ষেত">
+      <h3>রোগ ও পোকামাকড়</h3>
+      <p>রোগ শনাক্তকরণ ও প্রতিরোধের তথ্য</p>
+    </article>
+
+    <article class="tile">
+      <img src="https://images.unsplash.com/photo-1510130387422-82bed34b37e2?w=600" alt="মাছ">
+      <h3>মৎস্য চাষ</h3>
+      <p>মাছ চাষের প্রয়োজনীয় পরামর্শ</p>
+    </article>
+
+    <article class="tile">
+      <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?w=600" alt="খামার">
+      <h3>পশুপালন</h3>
+      <p>গবাদিপশু ও হাঁস-মুরগি পালন</p>
+    </article>
+
+    <article class="tile">
+      <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=600" alt="কৃষি পরিবেশ">
+      <h3>কৃষি প্রশিক্ষণ</h3>
+      <p>কৃষি শিক্ষা ও প্রশিক্ষণ</p>
+    </article>
+
+    <article class="tile">
+      <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600" alt="কৃষিপণ্য">
+      <h3>বাজারদর</h3>
+      <p>কৃষিপণ্যের বাজার তথ্য</p>
+    </article>
+  </section>
+
+  <section class="weather">
+    <h2>⚡ আবহাওয়া সতর্কতা</h2>
+    <strong>নমুনা প্রদর্শন</strong>
+    <p>বৃষ্টি, বজ্রপাত, ঘূর্ণিঝড় ও বন্যার সতর্কতা এখানে দেখানো হবে।</p>
+    <small>এখনো সরাসরি আবহাওয়ার তথ্য সংযুক্ত নয়।</small>
+  </section>
+
+  <section class="calendar">
+    <h2>📅 কৃষি ক্যালেন্ডার</h2>
+    <p>বাংলা ও ইংরেজি তারিখসহ কৃষিকাজের সময়সূচি এখানে যুক্ত হবে।</p>
+  </section>
+</main>
+
+<footer>
+  কৃষিবন্ধু © 2026 | বাংলাদেশের কৃষকদের জন্য
+</footer>
+</body>
+</html>
